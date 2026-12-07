@@ -1,5 +1,5 @@
 {
-  "$schema" : "https:\/\/schema.linearmouse.app\/0.10.2",
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.12.0",
   "schemes" : [
     {
       "if" : {
@@ -14,7 +14,56 @@
       "pointer" : {
         "acceleration" : 0,
         "disableAcceleration" : false,
+        "hardwareDPI" : 2400,
+        "speed" : 0.281
+      },
+      "scrolling" : {
+        "reverse" : {
+          "vertical" : true
+        }
+      }
+    },
+    {
+      "if" : {
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0xc08a",
+          "productName" : "MX Vertical Advanced Ergonomic Mouse",
+          "serialNumber" : "3A84E64B6C182A2B",
+          "vendorID" : "0x46d"
+        }
+      },
+      "pointer" : {
+        "acceleration" : 0,
         "speed" : 0.431
+      },
+      "scrolling" : {
+        "modifiers" : {
+          "vertical" : {
+            "command" : {
+              "type" : "auto"
+            }
+          }
+        },
+        "reverse" : {
+          "vertical" : true
+        }
+      }
+    },
+    {
+      "if" : {
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0xfc61",
+          "productName" : "USB Gaming Mouse",
+          "vendorID" : "0x4d9"
+        }
+      },
+      "pointer" : {
+        "acceleration" : 0.1,
+        "disableAcceleration" : false,
+        "redirectsToScroll" : false,
+        "speed" : 0.129
       },
       "scrolling" : {
         "reverse" : {

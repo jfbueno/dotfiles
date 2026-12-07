@@ -6,7 +6,6 @@ echo "Instalando colima e docker"
 brew install colima
 brew install docker
 brew install docker-compose
-brew install docker-completion
 
 mkdir -p ~/.zsh/completion
 docker completion zsh > ~/.zsh/completion/_docker

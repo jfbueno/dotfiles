@@ -8,8 +8,11 @@ export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 
 alias k='kubectl'
-alias ls='ls -a'
+compdef k=kubectl
+alias ls='ls -la'
 alias ll='ls -la'
+
+export BAT_STYLE="full,-numbers"
 
 # Carrega zshrc local para configs específicas da máquina
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
@@ -17,3 +20,4 @@ alias ll='ls -la'
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
+
