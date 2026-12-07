@@ -34,7 +34,7 @@
     lg = log --graph --oneline --decorate
     f = fetch
     p = push
-    sync = push --set-upstream origin HEAD 
+    sync = "!f() { d=$(git symbolic-ref --quiet --short refs/remotes/origin/HEAD 2>/dev/null); d=${d#origin/}; : \"${d:=main}\"; git switch \"$d\" && git fetch origin && git rebase \"origin/$d\"; }; f"
     s = sync
     pushsync = push --set-upstream origin HEAD
     fush = push --force-with-lease
